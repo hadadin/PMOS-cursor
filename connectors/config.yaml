@@ -1,0 +1,39 @@
+# PM OS Connector Configuration
+# Portable: commit to git. Declares WHAT to sync, not credentials.
+# Auth is handled by the Papaya MCP — no tokens in this file.
+
+jira:
+  enabled: true
+  cadence: "5m"
+  projects:
+    - key: "HELIX"
+      map_to: "proj-helix-onboarding"
+    # Add more Jira projects here
+  sync_epics_as_projects: true
+  sync_tickets_as_tasks: true
+
+confluence:
+  enabled: true
+  cadence: "daily"
+  spaces:
+    - key: "PLATFORM"
+      map_to: "knowledge/confluence/platform"
+    # Add more spaces here
+
+slack:
+  enabled: true
+  cadence: "1h"
+  channels:
+    - name: "#helix-team"
+      opt_in: true
+    - name: "#product"
+      opt_in: true
+    # Add more channels (opt-in only)
+
+google_calendar:
+  enabled: true
+  cadence: "15m"
+  calendars:
+    - id: "primary"
+      sync_past_days: 7
+      sync_future_days: 14

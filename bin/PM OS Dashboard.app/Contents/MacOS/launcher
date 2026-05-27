@@ -1,0 +1,5 @@
+#!/bin/bash
+# PM OS Dashboard.app — resolves vault root from app location (bin/PM OS Dashboard.app)
+APP_BUNDLE="$(cd "$(dirname "$0")/../.." && pwd)"
+VAULT_ROOT="$(cd "$APP_BUNDLE/../.." && pwd)"
+exec "$VAULT_ROOT/bin/open-dashboard.sh"

@@ -1,0 +1,6 @@
+{
+  "enableDataviewJs": true,
+  "enableInlineDataview": true,
+  "tableIdColumnName": "File",
+  "tableGroupColumnName": "Group"
+}

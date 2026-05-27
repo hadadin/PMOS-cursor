@@ -1,0 +1,19 @@
+{
+  "templates_folder": "templates",
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": true,
+  "enable_folder_templates": true,
+  "folder_templates": [
+    { "folder": "journal/day", "template": "templates/tpl-daily.md" },
+    { "folder": "journal/week", "template": "templates/tpl-weekly.md" },
+    { "folder": "journal/month", "template": "templates/tpl-monthly.md" },
+    { "folder": "journal/quarter", "template": "templates/tpl-quarterly.md" },
+    { "folder": "journal/year", "template": "templates/tpl-yearly.md" },
+    { "folder": "company/projects", "template": "templates/tpl-project.md" },
+    { "folder": "company/tasks", "template": "templates/tpl-task.md" },
+    { "folder": "company/meetings", "template": "templates/tpl-meeting.md" },
+    { "folder": "company/kpis", "template": "templates/tpl-kpi.md" },
+    { "folder": "company/stakeholders", "template": "templates/tpl-stakeholder.md" },
+    { "folder": "company/decisions", "template": "templates/tpl-decision.md" }
+  ]
+}

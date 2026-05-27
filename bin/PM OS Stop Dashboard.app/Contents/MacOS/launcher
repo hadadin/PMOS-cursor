@@ -1,0 +1,6 @@
+#!/bin/bash
+APP_BUNDLE="$(cd "$(dirname "$0")/../.." && pwd)"
+VAULT_ROOT="$(cd "$APP_BUNDLE/../.." && pwd)"
+osascript -e 'display notification "Stopping PM OS dashboard…" with title "PM OS"'
+"$VAULT_ROOT/bin/stop-dashboard.sh"
+osascript -e 'display notification "Dashboard stopped." with title "PM OS"'

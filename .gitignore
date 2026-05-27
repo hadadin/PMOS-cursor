@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.DS_Store
+.obsidian/workspace*
+.obsidian/cache
+dashboard/.env.local
+_archive/
+*.log

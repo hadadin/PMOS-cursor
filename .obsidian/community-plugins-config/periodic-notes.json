@@ -1,0 +1,26 @@
+{
+  "weekly": {
+    "enabled": true,
+    "folder": "journal/week",
+    "format": "YYYY-[W]ww",
+    "template": "templates/tpl-weekly.md"
+  },
+  "monthly": {
+    "enabled": true,
+    "folder": "journal/month",
+    "format": "YYYY-MM",
+    "template": "templates/tpl-monthly.md"
+  },
+  "quarterly": {
+    "enabled": true,
+    "folder": "journal/quarter",
+    "format": "YYYY-[Q]Q",
+    "template": "templates/tpl-quarterly.md"
+  },
+  "yearly": {
+    "enabled": true,
+    "folder": "journal/year",
+    "format": "YYYY",
+    "template": "templates/tpl-yearly.md"
+  }
+}

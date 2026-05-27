@@ -1,0 +1,165 @@
+New,Part,Part Type,Step,Timeline,Owner,Other Participants,Outcome,Notes,,,
+,Conceptualization,Process,Pre Concept - Brief,6 weeks before development start,PM-TL,PM,An alignment between the feature scope and the company strategy,"The brief needs to include description, priority, KPIs and goals, ETA and EE
+Link to the template: Hadar Blatman to create",,Position,Name
+,Conceptualization,Process,Feature Milestones (Planning Gantt),6 weeks before development start,PM,"ProjectM
+R&DTL (optional)","A project timeline covering PRD, Kickoff, Grooming, and readiness milestones",,,Company Management,"Oriel, Talia, Shai, Alex, Andrey, Zvika, Uri"
+Participants Clarification,Conceptualization,Process,"Discovery - PRD Requirements Gathering, Creation & Alignment",6 weeks before development start,PM,"Relevant stakeholders
+
+(*) Game Economy + BA Analyst - The Economy is needed for initial requirements and HL design","A finalized and approved PRD with input from all relevant stakeholders (Game Designer, R&D, BA, BI, Art, Game Economy, Monetization, Operation, the POC Game stakeholders, and CX)","(*) Contact research/Game design for initial brainstorm + market research (if needed) 
+
+(*) Work with BA to set the feature KPIs (it can be based on pre-analysis or benchmark of similar previous projects).
+
+All PRDs should be kept organized in Confluence for other stakeholders to have access and review/and feedback
+
+Red Flags List
+https://papaya.atlassian.net/wiki/spaces/PROD/pages/2924478468/Feature+Concept+Alignmen[…]+Flags+to+disscuss+with+the+Games+before+Final+Concept+PRD",,Squad,"PM, R&DTL, R&D Dev Team, BA, BI, Art"
+,Conceptualization,Process,PRD Initial Review ,4 weeks before development start,PM,PMTL,Collected feedback on the PRD prior to final approval,,,Stakeholder Options,"PMTL, R&D GL, Art, BA, BI, Legal, Economy, Monetization, Operation, Marketing, CX, ProjectM"
+,Conceptualization,Milestone,PRD Approval,4 weeks before development start,PM,"R&DTL
+GM Platform
+Director of Product
+PMTL
+R&D GL
+Head of Art
+POC Game BA TL
+POC Game Economy","Final approval for PRD, in addition to feedback on where to focus on kickoff meetings","(*) PRD must include:
+- Economy guidelines - https://papaya.atlassian.net/wiki/x/CIBbvg
+- Usage plan (Monetization - frequency of use)
+- KPIs and success metrics, including goals
+- Optional testing strategy
+- Show not only what is included, but also what is out of scope
+
+(*) PM will send the PRD link before the meeting
+
+(*) Consider inviting Game Design to the meeting for relevant features.",,GOs,"Ben, Ronit, Shira"
+Participants Clarification,Conceptualization,Gate,For tier 1 Features with Hard DD - Feature Concept - Management Gate,4 weeks before development start,PM,"Company Management - To schedual with Mika Peled Israel
+Ifat Steinman (Legal)
+ProjectM
+Any related feature's function (like R&D, Economy, Monetization, Game Design, etc.)
+R&D TL",Management feedback and approval,"One week before kickoff and including draft/approach economy config
+
+Feature Concept Templet
+https://docs.google.com/presentation/d/1GaZIAKz9v_dMWAousFix39R3DejYiai3SgnlnoCI6XU/edit?slide=id.p6#slide=id.p6",,Games PMs,"Niv, (Ortal, Elya), Nati, Ilya"
+New Step,Conceptualization,Gate,Games Handshake ,4 weeks before development start,PM,"Games GOs
+Director of Product
+PM TL
+R&D TL
+R&D GL
+POC Game Economy
+POC Game BA Analyst (Including BA TL)
+Game Design
+VP R&D
+Head of Analytics
+Alex
+Andrey
+Any related feature's function (like BI, Game BA, Monetization, Operation, etc.)",Games feedback and approval + Meeting summary email for a alignment,"One week before kickoff and including draft/approach economy config
+
+Show not only what is included, but also what is out of scope
+
+
+Red Flags List
+https://papaya.atlassian.net/wiki/spaces/PROD/pages/2924478468/Feature+Concept+Alignmen[…]+Flags+to+disscuss+with+the+Games+before+Final+Concept+PRD",,Games BA Leads,"Oran, Shai, Asaf"
+Participants Clarification,Conceptualization,Milestone,Kickoff,4 weeks before development,PM,"R&D TL
+Game Representatives
+POC Game Economy
+POC Game BA Analyst (Including BA TL)
+Game Design
+Relevant Stakeholders (like PMTL, ART, R&D GL, BA+BA TL, BI, Legal, Economy, Monetization, Operation, Marketing, CX, ProjectM) ","Summarize and share offline project discussions, including PRD link to align stakeholders, kick off development, and transition ownership to R&D TL with next steps and timeline
+
+R&D TL to take ownership and share the next steps and timeline of the feature",Handoff stage,,Monetization Games,"Shahaf, Sam, Gal"
+,Conceptualization,Process,ART Kickoff,4 weeks before development,PM,"Director of ART
+ART-GL/TL (UI, Animation, TechART)
+UX Writer",PRD review and discuss the project,,,Games Economy Leads,"Ben Kahila (Soli), Dor (Bingo), Nimrod (Bubble)"
+Owner Update,Grooming,Process,Art Grooming,4 weeks before development,PM,ART-GL/TL,"Detailed requirements, dependencies, main epics, and task headers",,,,
+Participants Update,Grooming,Process,BA & BI Grooming,2 weeks before development,"BA-TL, BI-TL","POC Game BA Analyst
+BI Engineer
+
+(*) Should be presented and approved by CTO as well, in this phase","A validated execution plan showing when each feature can be delivered based on available team capacity and sprint planning
+
+Detailed requirements, dependencies, main epics, and task headers",,,,
+,Grooming,Process,"Dev Grooming
+(including Economy Design, Operation Design)",2 weeks before development,R&D-TL,"Squad (Product & R&D)
+POC Game BA Analyst
+BI Engineer
+
+(*) Game Economy Manager + Platform BA Analyst are needed in the process to approve the configuration structure and needs with the squads' BE developer ","Detailed requirements, dependencies, Feature breakdown to Epics, tasks headers, and dev skeleton ","Game Economy PLC - https://papaya.atlassian.net/wiki/x/CIBbvg
+",,,
+Participants Update,Grooming,Gate,Dev Plan Approval,2 weeks before development,R&D-TL,"R&D GL
+
+(*) Should be presented and approved by VP R&D and CTO as well, in this phase","Approval of the development plan, including Feature breakdown to Epics, demos/milestones dates, and get the green light to start dev work",,,,
+,Grooming,Process,Open Jira Tickets and Set a Feature Gantt,2 weeks before development,R&D-TL,Squad,"Jira tickets created with estimation, dependencies, and allocation of tickets to sprints and committed Due Date (AKA Tech Sanity Date)",Transition Stage,,,
+,Grooming,Process,QA Test Cases,1 week before development,QA,Squad,Approved QA test cases with edge cases and inter-team dependencies addressed,,,,
+,Execution,Gate,ART Design Approval - Stakeholders Gate,1 week before development,PM,"Stakeholders
+Art GL",Art assets shared and approved by management for main flows,Can happen earlier once art is finalized,,,
+Checkpoint,Execution,Checkpoint,Initial Sprints + Sprint Ceremonies + Demos,On-going,R&D-TL,Squad,Shared Sprints Demos in feature dedicated Slack channel & in the relevant Epic + Validate due date (R&D Sanilty date) ,Checkpoint Stage,,,
+,Execution,Process,BA-BI validation,On-going,"BA-TL, BI-TL","POC Game BA Analyst
+BI Engineer
+Relevant Developer
+POC Game Economy","Confirmed alignment on BA-BI events, tables, tags, conditions, segmentation, and test approach",,,,
+Updated - POC Game + CTO,Execution,Gate,Economy Config Approval with the First Game ,On-going,PM,"POC Game BA Analyst (Including BA TL)
+POC Game Economy
+Head of Economy
+GO
+CTO",Final configuration shared and approved by the Games,Game Economy PLC - https://papaya.atlassian.net/wiki/x/CIBbvg,,,
+Checkpoint,Execution,Checkpoint,Additional Sprints + Sprint Ceremonies + Demos,On-going,R&D-TL,Squad,Shared Sprints Demos in feature dedicated Slack channel & in the relevant Epic + Validate due date (R&D Sanilty date) ,Checkpoint Stage,,,
+,Execution,,Configuration documentation review with Operation (before Playtest)  ,Before Playtest,R&D-TL,"PM
+Operations Manager 
+Relevant squad members (developer, QA)",,,,,
+,Execution,Gate,Playtest - Stakeholders Gate,2 weeks before production,R&D-TL,"Company Management
+Squad
+ProjectM
+Games Representatives
+Games GOs + PM Leads 
+Game Design
+Relevant Stakeholders (like PMTL, R&D GL, BA + BA TL + BA GL, BI, Legal, Economy, Monetization, Operation, Marketing, CX, ProjectM)",Summary of all raised issues and feedback. Mark what is a blocker and what is not for Sanity/AB opening,"Come prepared with known issues and clear guidelines on how to test
+
+Write notes and share a summary and a new timeline if needed
+ 
+The playtest should include the Economy config that is similar to the final
+
+Playtest feedback templet: 
+https://docs.google.com/spreadsheets/d/1XPSsTsgF_lISWPFo-UGeSt65y4r6pgtf47i6yIBhKh0/edit?gid=0#gid=0",,,
+Checkpoint,Execution,Checkpoint,Last Sprints + Sprint Ceremonies + Demos,On-going,R&D-TL,Squad,Shared Sprints Demos in feature dedicated Slack channel & in the relevant Epic + Validate due date (R&D Sanilty date) ,Checkpoint Stage,,,
+,Execution,Process,FAQs Creation,2 weeks before production,UX Writer,"Rotem W
+PM
+Legal",FAQs reviewed and approved for feature readiness,,,,
+Participants Clarification,Execution,Gate,Final playtest - Stakeholders Gate (*If needed),,R&D-TL,"Company Management
+PM
+Game Representatives
+Game Design
+Relevant Stakeholders (like PMTL, R&D GL, BA + BA TL + BA GL, BI, Legal, Economy, Monetization, Operation, Marketing, CX, ProjectM)",Summary of all raised issues and feedback. Mark what is a blocker and what is not for Sanity/AB opening,"Come prepared with known issues and clear guidelines on how to test
+
+Write notes and share a summary and a new timeline if needed
+ 
+The playtest should include the Economy config that is similar to the final
+
+Playtest feedback templet: 
+https://docs.google.com/spreadsheets/d/1XPSsTsgF_lISWPFo-UGeSt65y4r6pgtf47i6yIBhKh0/edit?gid=0#gid=0",,,
+,Execution,Process,Feature Handover to CX,2 weeks before production,PM,Rotem W + Daniel Cohen,,,,,
+Participants Clarification,Launch,Gate,Pre Launch Meeting,2 weeks before production,PM,"R&D TL
+POC Game Representatives
+Relevant Stakeholders (like PMTL, R&D GL, BA + BA TL, BI, Legal, Economy, Monetization, Operation, Marketing, CX, ProjectM)","Feature release plan from business perspective - POC game, sanity approach, AB test approach, economy design, monetization, CX",Transition Stage,,,
+,Launch,Milestone,Tech Sanity,Production,R&D-TL,Project Channel,"Agreement on the release technical setup, including population, R&D dashboards, and monitoring",Platform PM & BA will assist with communicating to games and scheduling sanity dates,,,
+,Launch,Process,Production Monitoring,On-going,R&D-TL,Project Channel,Monitoring stability and performance of the release,,,,
+,Launch,Milestone,BA Sanity,Production,BA Analyst,Project Channel,Open the feature for a dedicated very small population (up to 2000 users) to make sure users get what we aim for (economy & treatment & dashboards) & we do not experience major drops in KPIs ,,,,
+,Launch,Milestone,AB Test,Production,"BA Analyst, PM",Project Channel,"Analyst - Initiate AB test discussions, close dates, open test, and set it in all systems (including the Smartlook) , monitor, share ongoing updates, give recommendations, close test, and represent in BA meetings.
+
+PM - Make sure to add the moderators from this list to the AB Test users - https://docs.google.com/spreadsheets/d/1KmmnDVNj0973cHUpqVCjYEBEZ0qZu4fxMLuvWQvzbsA/edit?gid=0#gid=0",,,,
+,Launch,Milestone,Feature Implementation for POC Game,After an AB Test successful ,PM,"All POC Game functions
+
+Project Slack Channel","Share AB Test results of the POC Game and the reason for implementing the feature
+
+Feedback the squad and celebrate success",Formal transition stage + structured handover to the POC Game,,,
+,Launch,Process,"Feature Handover to ALL Games
+(For LiveOps - after two successful test iterations, and for Continuous features - once there is clear success of the feature)",,PM,"POC Game BA Analyst
+POC Economy Games
+Game Representatives
+BA Games
+Economy Games
+Operations","Handover of feature components and abilities, share recommendations for use or for future tests. Shake hands on full transition, and set a timeline if needed","(*) The handover will focus on the POC game, but will be done for all games.
+
+Create proper technical documentation
+
+Presentation Template
+https://docs.google.com/presentation/d/1r5QHCi6YstIVIILrJXtgi5bszAWlQiu3oa4Q1M6h2AA/edit?usp=sharing",,,
+,Launch,,Retro ,After a rollout or AB test completion,"PM, R&D-TL","Squad
+Relevant Stakeholders (like PMTL, R&D GL, BA, BI, Legal, Economy, Monetization, Operation, Marketing, CX, ProjectM)",A retrospective summary including AIs and the owner for each one,"All squad members should come prepared/ maybe have a questionnaire/survey (generic), start with business goals - did we achieve them? How were our estimations? Did we stand within the timeline? Retros can be conducted closer to the AB test",,,
