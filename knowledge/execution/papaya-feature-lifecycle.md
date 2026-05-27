@@ -139,9 +139,31 @@ If `flc.tier: 1` (hard DD), **must** complete `flc-management-gate`. Tier 2+ can
 | R&D-TL | Kickoff handoff → Execution |
 | BA-TL / BI-TL | Grooming, validation, sanity |
 | POC Game Economy / BA | PRD, grooming, economy gates |
-| Legal (Ifat) | Tier 1 gate, FAQs |
+| Legal (Ifat Steinman) | Tier 1 gate, FAQs |
 | CX (Rotem W, Daniel Cohen) | Handover, pre-launch |
 | ProjectM | Gantt, playtest, launch |
+
+## Participant roster (March 2026 CSV)
+
+| Group | Names |
+|-------|-------|
+| Company Management | Oriel, Talia, Shai, Alex, Andrey, Zvika, Uri |
+| GOs | Ben, Ronit, Shira |
+| Games PMs | Niv, Ortal, Elya, Nati, Ilya |
+| Games BA Leads | Oran, Shai, Asaf |
+| Monetization Games | Shahaf, Sam, Gal |
+| Games Economy Leads | Ben Kahila (Soli), Dor (Bingo), Nimrod (Bubble) |
+
+## Gate reminder protocol
+
+Brain runs skill **`flc-gate-check`** on standup, pull-context, and project work. Rule: `.cursor/rules/10-flc-reminders.md`.
+
+| Alert | Threshold |
+|-------|-----------|
+| Overdue | due < today, status not done/skipped/n/a |
+| Due soon | Gate or Milestone due ≤7 days |
+| Blocked | prior FLC step not complete |
+| Anchor missing | dev_start or production unset → relative dates only |
 
 ## Links
 
@@ -151,6 +173,7 @@ If `flc.tier: 1` (hard DD), **must** complete `flc-management-gate`. Tier 2+ can
 
 ## Related
 
-- [[company/projects/_index]] — project portfolio
+- [[knowledge/execution/papaya-feature-lifecycle]]
 - Project hub template: `templates/tpl-project/index.md`
 - FLC tracker template: `templates/tpl-project/flc-tracker.md`
+- FLC gate check skill: `.cursor/skills/execution/flc-gate-check/SKILL.md`

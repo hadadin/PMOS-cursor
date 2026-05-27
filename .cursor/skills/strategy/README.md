@@ -1,10 +1,27 @@
 # Strategy Topic - Atomic Skills
 
-This folder contains 7 atomic skills for TOPIC 1: STRATEGY. Each skill is self-contained and focused on a single strategic capability.
+This folder contains **9 atomic skills** for TOPIC 1: STRATEGY. Each skill is self-contained and focused on a single strategic capability.
 
 ## Skills Overview
 
-### 1. Vision Narrative (`vision-narrative/SKILL.md`) — 8.6 KB
+### 1. GIST Framework (`gist-framework/SKILL.md`) — NEW
+**Purpose**: Itamar Gilad's GIST — Goals (OKRs) → Ideas (hypotheses) → Step-projects (≤10-week experiments) → Tasks. Rejects waterfall roadmaps and multi-quarter feature commitments.
+
+**Use when**: Planning features, scoping projects, prioritizing ideas, checking OKR alignment, breaking work into experiments, or pushing back on big-bang roadmaps.
+
+**Output**: GIST map, Idea Bank with ICE scores, step-project spec with success/kill criteria
+
+**Key rules**:
+- Goals = OKRs only (never "build X" as strategy)
+- Ideas = hypotheses (assume 1-in-3 success)
+- Step-projects = Mockup → Prototype → MVP → Dogfood → Beta → Launch
+- Build for disposability, feature flags, analytics first
+
+→ Vault index: [[skills/_moc-skills|PM Skills Library]]
+
+---
+
+### 2. Vision Narrative (`vision-narrative/SKILL.md`) — 8.6 KB
 **Purpose**: Craft a 3-part vision narrative (Current → Transition → Future) that inspires teams and aligns stakeholders on your 2-3 year product future.
 
 **Use when**: You need to communicate long-term direction, inspire execution, align stakeholders, or guide prioritization.
@@ -19,7 +36,7 @@ This folder contains 7 atomic skills for TOPIC 1: STRATEGY. Each skill is self-c
 
 ---
 
-### 2. Product Strategy Map (`product-strategy-map/SKILL.md`) — 13 KB
+### 3. Product Strategy Map (`product-strategy-map/SKILL.md`) — 13 KB
 **Purpose**: Define your product's strategic position across 6 critical dimensions: target audience, problem, value proposition, differentiation, channels, and monetization.
 
 **Use when**: Building strategy from scratch, clarifying positioning, aligning teams, or analyzing competition.
@@ -36,7 +53,7 @@ This folder contains 7 atomic skills for TOPIC 1: STRATEGY. Each skill is self-c
 
 ---
 
-### 3. 4D Roadmap (`4d-roadmap/SKILL.md`) — 14 KB
+### 4. 4D Roadmap (`4d-roadmap/SKILL.md`) — 14 KB
 **Purpose**: Create a strategic roadmap using four lenses (Strategy, Vision, Customer, Business) to prevent single-lens blindspots and balance priorities using RICE + effort-impact matrix.
 
 **Use when**: Building roadmaps, avoiding blind spots, prioritizing initiatives, resolving conflicts, or communicating to multiple audiences.
@@ -53,7 +70,7 @@ This folder contains 7 atomic skills for TOPIC 1: STRATEGY. Each skill is self-c
 
 ---
 
-### 4. Now/Next/Later Roadmap (`now-next-later/SKILL.md`) — 13 KB
+### 5. Now/Next/Later Roadmap (`now-next-later/SKILL.md`) — 13 KB
 **Purpose**: Create a simple, time-boxed roadmap with capacity planning and quarterly rollout. Simpler alternative to 4D or quarterly roadmaps.
 
 **Use when**: You want simplicity and clear time-boxing, building for non-technical audiences, or managing rolling quarterly plans.
@@ -68,7 +85,7 @@ This folder contains 7 atomic skills for TOPIC 1: STRATEGY. Each skill is self-c
 
 ---
 
-### 5. OKR Loops (`okr-loops/SKILL.md`) — 16 KB
+### 6. OKR Loops (`okr-loops/SKILL.md`) — 16 KB
 **Purpose**: Set ambitious, outcome-oriented OKRs and run the full cycle: Set → Socialize → Execute → Review.
 
 **Use when**: Setting quarterly or annual goals, translating strategy into measurable outcomes, or establishing goal-setting cadence.
@@ -85,7 +102,7 @@ This folder contains 7 atomic skills for TOPIC 1: STRATEGY. Each skill is self-c
 
 ---
 
-### 6. Lever Dashboard (`lever-dashboard/SKILL.md`) — 18 KB
+### 7. Lever Dashboard (`lever-dashboard/SKILL.md`) — 18 KB
 **Purpose**: Identify the 5-10 key metrics (levers) that actually drive your outcome metric, then track leading indicators weekly.
 
 **Use when**: Building metrics dashboards, aligning metrics with OKRs, investigating metric correlation, or setting up monitoring.
@@ -102,7 +119,7 @@ This folder contains 7 atomic skills for TOPIC 1: STRATEGY. Each skill is self-c
 
 ---
 
-### 7. Decision Architecture (`decision-architecture/SKILL.md`) — 19 KB
+### 8. Decision Architecture (`decision-architecture/SKILL.md`) — 19 KB
 **Purpose**: Define who makes which decisions (Type 1 vs Type 2), how they're escalated, and who's involved (decision-making circle vs advisory vs informed).
 
 **Use when**: Designing decision processes, clarifying authority, reducing bottlenecks, or building decision culture.
@@ -123,6 +140,7 @@ This folder contains 7 atomic skills for TOPIC 1: STRATEGY. Each skill is self-c
 
 | Situation | Skill |
 |-----------|-------|
+| Plan features iteratively (OKRs, not roadmaps) | **GIST Framework** |
 | Need to articulate a 2-3 year product future | **Vision Narrative** |
 | Need to define strategic position across 6 dimensions | **Product Strategy Map** |
 | Need to build roadmap with 4 strategic lenses | **4D Roadmap** |
@@ -206,12 +224,12 @@ To install these skills for use in Claude Code or other tools:
 
 ## Next Steps
 
-1. **Familiarize yourself** with the 7 skills and their purposes
-2. **Start with** the most critical skill for your current work (usually Product Strategy Map → 4D Roadmap → OKR Loops)
+1. **Familiarize yourself** with the 10 skills and their purposes
+2. **Start with** GIST or Product Strategy Map → 4D Roadmap → OKR Loops for planning work
 3. **Reference** the knowledge base files (listed in kb-source) for deeper theory and examples
 4. **Update these skills** as you learn and adapt them to your organization's needs
 
 ---
 
-**Last updated**: March 29, 2026
-**Skill set version**: 1.0
+**Last updated**: 2026-05-27
+**Skill set version**: 1.1

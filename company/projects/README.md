@@ -65,6 +65,17 @@ flowchart LR
 
 **Rule:** Any FLC step due within 7 days with status ≠ done → standup + task or blocked log.
 
+## Gate & deadline reminders
+
+Brain runs skill **`flc-gate-check`** automatically on:
+- Morning standup (all active projects)
+- Pull-context on a project
+- Any project work session (FLC pulse if overdue or gate due ≤7d)
+
+Say **"FLC check"** or **"what gates are due?"** for a full traffic-light report.
+
+Rule: `.cursor/rules/10-flc-reminders.md` · Source CSV: `raw/data/papaya-flc-march-2026.csv`
+
 ## Related entities
 
 | Entity | Location | Links via |

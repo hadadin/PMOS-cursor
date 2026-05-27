@@ -66,6 +66,7 @@ LIMIT 7
 
 ## System Health
 
+- Skills library: [[skills/_moc-skills|PM Skills Library]] (105 skills)
 - Unprocessed inbox: check `raw/inbox/`
 - Orphan notes: see [[meta/orphans]]
 - Context health: see [[meta/context-health]]

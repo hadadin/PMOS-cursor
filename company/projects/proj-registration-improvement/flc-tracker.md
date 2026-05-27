@@ -9,7 +9,17 @@ updated: 2026-05-27
 
 Anchor dates on [[index]]: `flc.dev_start`, `flc.production`. **Both unset** — due column shows relative offsets until anchors are set.
 
-Reference: [[knowledge/execution/papaya-feature-lifecycle]]
+Reference: [[knowledge/execution/papaya-feature-lifecycle]] · Reminders: skill `flc-gate-check`
+
+## Gates watch (next approvals)
+
+| Gate / Milestone | Due | Status | Participants | Blocked by |
+|------------------|-----|--------|--------------|------------|
+| flc-games-handshake | ▲ set dev_start | pending | Games GOs, Dir Product, R&D TL | PRD approval |
+| flc-kickoff | ▲ set dev_start | pending | R&D TL, stakeholders | Games handshake |
+| flc-management-gate | n/a | n/a | tier 2 | — |
+
+▲ **Anchors unset** — run `bin/flc-dates.sh DEV_START PRODUCTION` when dev start is committed.
 
 ## At a glance
 

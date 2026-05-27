@@ -22,7 +22,7 @@ Last updated: 2026-05-26
 
 ### Strategy work
 → `knowledge/strategy/`
-→ Skills: `mastering-pm-strategy` `mastering-pm-roadmap`
+→ Skills: `gist-framework` `okr-loops` `4d-roadmap` `now-next-later`
 
 ### Discovery / research
 → `knowledge/discovery/`
@@ -57,9 +57,16 @@ Last updated: 2026-05-26
 ### Pull project context
 → Read `company/projects/proj-<slug>/index.md`
 → Check `flc-tracker.md` for FLC step status and due dates
+→ **Run skill `flc-gate-check`** — overdue steps, next gates, blocked milestones
 → Follow wikilinks ≤2 hops: meetings, KPIs, stakeholders, decisions, tasks
-→ FLC reference: `knowledge/execution/papaya-feature-lifecycle.md`
+→ FLC reference: `knowledge/execution/papaya-feature-lifecycle.md` (source: `raw/data/papaya-flc-march-2026.csv`)
+→ Compute dates: `bin/flc-dates.sh DEV_START PRODUCTION`
 → Check phase folders (`01-conceptualization/` … `04-launch/`) for deliverables
+
+### FLC gate / deadline check
+→ Skill: `flc-gate-check`
+→ Rule: `.cursor/rules/10-flc-reminders.md`
+→ Every project has `flc-tracker.md` — 34 steps across 4 parts
 
 ### End of day
 → Write/update `journal/day/YYYY-MM-DD.md`
@@ -82,7 +89,7 @@ Last updated: 2026-05-26
 | Raw | `raw/` | Immutable source artifacts |
 | Wiki | `company/`, `journal/`, `knowledge/`, `atlas/` | LLM-owned compounding artifact |
 | Meta | `meta/` | Self-improvement signals |
-| Skills | `.cursor/skills/`, `skills/` | PM frameworks as specialized agents |
+| Skills | `.cursor/skills/`, `skills/` | PM frameworks — [[skills/_moc-skills|PM Skills Library]] |
 | Templates | `templates/` | Entity templates |
 | Dashboard | `dashboard/` | Next.js web app |
 | Connectors | `connectors/` | MCP-driven external integrations |

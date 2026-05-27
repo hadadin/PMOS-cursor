@@ -171,7 +171,9 @@ Papaya company graph (org knowledge)
 
 **"Retention is dropping"** → [[retention-bullseye]] → [[retention-funnel-analysis]] → [[activation-framework]] → [[engagement-strategies]] → [[experimentation]]
 
-**"Time for quarterly planning"** → [[product-strategy-map]] → [[4d-roadmaps]] → [[okr-loops]] → [[lever-dashboards]]
+**"Time for quarterly planning"** → [[skills/strategy/gist-framework/SKILL|GIST Framework]] → [[product-strategy-map]] → [[4d-roadmaps]] → [[okr-loops]] → [[lever-dashboards]]
+
+**"Plan a feature without waterfall"** → [[skills/strategy/gist-framework/SKILL|GIST Framework]] → [[skills/discovery/mvp-design/SKILL|MVP Design]] → [[skills/execution/flc-gate-check/SKILL|FLC Gate Check]]
 
 **"Why aren't we growing?"** → [[growth-models]] → [[acquisition-loops]] → [[monetization-strategy]] → [[experimentation]]
 

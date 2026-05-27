@@ -3,11 +3,11 @@ type: domain
 name: CX
 owner: "[[person-noam-hadadi]]"
 subdomains: [support, vip]
-stakeholders: ["[[person-zvika-koren]]"]
+stakeholders: ["[[person-zvika-koren]]", "[[person-ran-yechezkel]]"]
 projects: []
 kpis: []
 created: 2026-05-26
-updated: 2026-05-26
+updated: 2026-05-27
 ---
 # CX
 
@@ -22,3 +22,4 @@ Customer experience: player support, VIP programs, service quality, and player-f
 
 ## Key Stakeholders
 - [[person-zvika-koren]] — Head of CX
+- [[person-ran-yechezkel]] — BA Team Lead; analytics, A/B tests, insights

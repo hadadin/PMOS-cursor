@@ -191,6 +191,7 @@ unlike [current alternatives] which [limitation].
 
 ## Related Frameworks
 
+- [[skills/strategy/gist-framework/SKILL|GIST Framework]] — Step-project layer above MVP scoping
 - [[persona-jtbd]] — Defines who the MVP serves
 - [[opportunity-validation]] — Validates the opportunity before MVP scoping
 - [[constrained-divergence]] — Generates solution candidates for the MVP

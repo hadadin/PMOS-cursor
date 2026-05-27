@@ -18,3 +18,13 @@ Parseable: `grep "^## \[" log.md | tail -10` gives last 10 entries.
 ## [2026-05-27] ingest | Papaya Feature Lifecycle (FLC) — March 2026 CSV
 
 ## [2026-05-27] query/implementation | FLC project structure fully implemented — templates, bin/new-project.sh, bin/flc-dates.sh, registration scaffold, rules/09-project-structure.md
+
+## [2026-05-27] query/flc-reminders | FLC gate-check skill + 10-flc-reminders rule — proactive gate/deadline alerts on projects
+
+## [2026-05-27] query/skill | gist-framework — Itamar Gilad GIST (Goals, Ideas, Step-projects, Tasks)
+
+## [2026-05-27] lint/vault-index | skills/_moc-skills.md created; GIST + FLC in strategy/execution READMEs; 00-index + knowledge/_index linked
+
+## [2026-05-27] query/stakeholder | Ran Yechezkel profile — BA Team Lead, CX analytics, value-first / 80/20
+
+## [2026-05-27] query/stakeholder | Ran Yechezkel — advance-notice working agreement (dev, dates, open tickets)

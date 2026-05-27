@@ -20,3 +20,4 @@ Compounding patterns Brain notices about the user and the work. **Loaded into co
 - Morning standup is the first interaction of the day
 - Meeting transcripts are the highest-leverage ingest source (tacit knowledge)
 - Decisions should always capture alternatives considered, not just the choice made
+- **FLC gate reminders:** Every project tracks against Papaya FLC (`flc-tracker.md`). Brain runs `flc-gate-check` on standup and project work — surfaces overdue steps, gates due ≤7d, and blocked approvals. Set `flc.dev_start` + `flc.production` to unlock absolute due dates.

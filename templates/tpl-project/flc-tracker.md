@@ -11,7 +11,15 @@ Anchor dates live on [[index|project hub]] (`flc.dev_start`, `flc.production`). 
 
 **Status values:** `pending` | `in-progress` | `done` | `skipped` | `blocked` | `n/a`
 
-Reference: [[knowledge/execution/papaya-feature-lifecycle]]
+Reference: [[knowledge/execution/papaya-feature-lifecycle]] · Reminders: skill `flc-gate-check`
+
+## Gates watch (next approvals)
+
+| Gate / Milestone | Due | Status | Participants | Blocked by |
+|------------------|-----|--------|--------------|------------|
+| ▲ set dev_start to compute | | | | |
+
+Run `bin/flc-dates.sh DEV_START PRODUCTION` → paste Due column below.
 
 ## At a glance
 

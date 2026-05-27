@@ -498,6 +498,7 @@ JANUARY: Reflect on annual performance, set new annual OKRs
 ## Cross-References
 
 - [[product-strategy-map]] — OKRs operationalize your strategy
+- [[skills/strategy/gist-framework/SKILL|GIST Framework]] — Goals layer before OKR detail
 - [[4d-roadmaps]] — Roadmap objectives become OKRs
 - [[vision-narratives]] — Vision informs annual OKRs
 - [[lever-dashboards]] — Dashboard for tracking OKR progress

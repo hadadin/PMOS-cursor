@@ -4,7 +4,7 @@ An end-to-end AI operating system for product managers. Three layers:
 
 - **Brain** — Cursor agent that ingests, queries, and maintains a knowledge graph
 - **Company** — Structured markdown entities (projects, tasks, meetings, KPIs, stakeholders, decisions)
-- **Skills** — 103 PM frameworks as specialized agent skills
+- **Skills** — 105 PM frameworks as specialized agent skills — [[skills/_moc-skills|PM Skills Library]]
 
 ## Quick Start
 
@@ -47,7 +47,8 @@ See `company/projects/README.md` for the full FLC folder structure.
 AGENTS.md            # Brain system prompt
 MEMORY.md            # <200-line routing index
 .cursor/rules/       # Always-on agent behaviors
-.cursor/skills/      # 103 PM framework skills
+.cursor/skills/      # 105 PM framework skills — see skills/_moc-skills.md
+skills/              # Obsidian-browsable mirror + [[skills/_moc-skills|PM Skills Library]]
 raw/                 # Immutable source artifacts
 company/             # Wiki entities (projects, tasks, meetings, KPIs, etc.)
                      #   projects: proj-<slug>/index.md + flc-tracker + 4 FLC phase folders

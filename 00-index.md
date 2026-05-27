@@ -1,6 +1,6 @@
 # PM OS Index
 
-**Last updated:** 2026-05-26
+**Last updated:** 2026-05-27
 Master routing. Read this for the full catalog. See [[MEMORY]] for the <200-line progressive-disclosure version.
 
 ---
@@ -47,8 +47,11 @@ Column specs: [[company/ENTITY-INDEX-SCHEMAS]]
 
 ## Skills Registry
 
-103 skills across 17 categories:
-- `strategy/` — roadmap, OKR, vision, decision architecture
+**105 skills** across 17 categories → [[skills/_moc-skills|PM Skills Library]] (full catalog + Dataview)
+
+Recent: [[skills/strategy/gist-framework/SKILL|GIST Framework]], [[skills/execution/flc-gate-check/SKILL|FLC Gate Check]]
+
+- `strategy/` — GIST, roadmap, OKR, vision, decision architecture
 - `discovery/` — opportunity validation, competitive analysis, personas
 - `design/` — PRD, wireframing, UX, journey maps
 - `execution/` — project plans, kickoffs, risk management

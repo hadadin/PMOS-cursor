@@ -120,10 +120,11 @@ conceptualization → grooming → execution → launch
 
 | Phase | Load From | Invoke Skill |
 |---|---|---|
-| Conceptualization | `knowledge/discovery/` | opportunity-validation, opportunity-solution-tree, prd |
+| Conceptualization | `knowledge/discovery/` | **gist-framework**, opportunity-validation, opportunity-solution-tree, prd |
 | Grooming | `knowledge/execution/` | delivery-planning, team-raci |
-| Execution | `knowledge/execution/` | pm-feature-development, dropsa-risk |
+| Execution | `knowledge/execution/` | pm-feature-development, dropsa-risk, **flc-gate-check** |
 | Launch | `knowledge/launch/` | pm-feature-launch, tars-evaluation, retrospective |
+| **FLC (any phase)** | `knowledge/execution/papaya-feature-lifecycle.md` | **flc-gate-check** — gates, deadlines, anchor dates |
 | Retention | `knowledge/retention/` | ret-foundation, ret-activation |
 | Metrics | `knowledge/data/` | mastering-pm-metrics, analytics-strategy |
 

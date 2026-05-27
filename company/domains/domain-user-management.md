@@ -27,4 +27,4 @@ Account lifecycle: registration, authentication, login, and identity flows.
 - [[proj-registration-improvement/index]]
 
 ## Key Stakeholders
-- [[person-ran-yechezkel]] — analytics / measurement
+- [[person-ran-yechezkel]] — BA Team Lead; analytics / measurement ([[domain-cx]] primary)
